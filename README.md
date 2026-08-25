@@ -25,16 +25,5 @@
 ### Estatísticas do GitHub
 
 <p align="left">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Cachinnas&show_icons=true&theme=radical" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cachinnas&layout=compact&theme=radical" />
-</p>
-
-<p align="left">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Cachinnas&theme=radical" />
-</p>
-
-### Troféus
-
-<p align="left">
-<img src="https://github-profile-trophy.vercel.app/?username=Cachinnas&theme=radical&row=1&column=6" />
+<img src="https://streak-stats.demolab.com/?user=Cachinnas&theme=radical" alt="GitHub Streak" />
 </p>

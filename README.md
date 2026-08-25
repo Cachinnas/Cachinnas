@@ -21,9 +21,3 @@
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 </p>
-
-### Estatísticas do GitHub
-
-<p align="left">
-<img src="https://streak-stats.demolab.com/?user=Cachinnas&theme=radical" alt="GitHub Streak" />
-</p>

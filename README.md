@@ -8,7 +8,7 @@
 ### Sobre mim
 - Estudante/desenvolvedor com foco em **C++** e **Python**
 - Interesse em sistemas operacionais, estruturas de dados e algoritmos
-- Também atuo com visão computacional (ex: análise de movimento/agachamento)
+- Também atuo com visão computacional e análise de dados
 - Contato: cachina040@gmail.com
 
 ### Tecnologias
